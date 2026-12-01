@@ -106,3 +106,4 @@ erstgenannt
 letztgenannt
 Warnlampe
 wackelig
+greifbar
